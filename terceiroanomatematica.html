@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matemática</title>
+  <style>
+    body {
+      background-color: rgb(20, 31, 35);
+      color: rgb(73, 192, 248);
+    }
+    .questao {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center">Você escolheu matemática do terceiro ano!</h1>
+  <h3 style="text-align: center">Por favor, responda às seguintes perguntas:</h3>
+  
+  <div class="questao">
+    <h4>Qual é o resultado da adição 77 + 12?</h4>
+    <input type="radio" id="88" name="resposta1" value="88">
+    <label for="88">88</label>
+    <input type="radio" id="99" name="resposta1" value="99">
+    <label for="99">99</label>
+    <input type="radio" id="89" name="resposta1" value="89">
+    <label for="89">89</label>
+    <button onclick="verificarResposta1()">Verificar</button>
+    <button onclick="limparResposta1()">Limpar</button>
+    <p id="resultado1"></p>
+  </div>
+  
+  <div class="questao">
+    <h4>Qual é o resultado da subtração 88 - 25?</h4>
+    <input type="radio" id="63" name="resposta2" value="63">
+    <label for="63">63</label>
+    <input type="radio" id="73" name="resposta2" value="73">
+    <label for="73">73</label>
+    <input type="radio" id="56" name="resposta2" value="56">
+    <label for="56">56</label>
+    <button onclick="verificarResposta2()">Verificar</button>
+    <button onclick="limparResposta2()">Limpar</button>
+    <p id="resultado2"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual operação está correta?</h4>
+    <input type="radio" id="27+15=37" name="resposta3" value="27+15=37">
+    <label for="27+15=37">27+15=37</label>
+    <input type="radio" id="23-4=18" name="resposta3" value="23-4=18">
+    <label for="23-4=18">23-4=18</label>
+    <input type="radio" id="34+12=47" name="resposta3" value="34+12=47">
+    <label for="34+12=47">34+12=47</label>
+    <button onclick="verificarResposta3()">Verificar</button>
+    <button onclick="limparResposta3()">Limpar</button>
+    <p id="resultado3"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual operação está incorreta?</h4>
+    <input type="radio" id="32+15=46" name="resposta4" value="32+15=46">
+    <label for="32+15=46">32+15=46</label>
+    <input type="radio" id="14-5=9" name="resposta4" value="14-5=9">
+    <label for="14-5=9">14-5=9</label>
+    <input type="radio" id=22-3=19" name="resposta4" value="22-3=19">
+    <label for="22-3=19">22-3=19</label>
+    <button onclick="verificarResposta4()">Verificar</button>
+    <button onclick="limparResposta4()">Limpar</button>
+    <p id="resultado4"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual das adições a seguir tem a maior soma?</h4>
+    <input type="radio" id="65+18" name="resposta5" value="65+18">
+    <label for="65+18">65+18</label>
+    <input type="radio" id="12+45" name="resposta5" value="12+45">
+    <label for="12+45">12+45</label>
+    <input type="radio" id="73+7" name="resposta5" value="73+7">
+    <label for="73+7">73+7</label>
+    <button onclick="verificarResposta5()">Verificar</button>
+    <button onclick="limparResposta5()">Limpar</button>
+    <p id="resultado5"></p>
+  </div>
+
+  <script>
+    function verificarResposta1() {
+      const resposta = document.querySelector('input[name="resposta1"]:checked').value;
+      if (resposta === "89") {
+        document.getElementById('resultado1').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado1').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta1() {
+      document.querySelectorAll('input[name="resposta1"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado1').innerHTML = '';
+    }
+    
+    function verificarResposta2() {
+      const resposta = document.querySelector('input[name="resposta2"]:checked').value;
+      if (resposta === "63") {
+        document.getElementById('resultado2').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado2').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta2() {
+      document.querySelectorAll('input[name="resposta2"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado2').innerHTML = '';
+    }
+
+    function verificarResposta3() {
+  const resposta = document.querySelector('input[name="resposta3"]:checked').value;
+  if (resposta === "27+15=37") {
+    document.getElementById('resultado3').innerHTML = 'Resposta correta!';
+  } else {
+    document.getElementById('resultado3').innerHTML = 'Resposta incorreta!';
+  }
+}
+
+function limparResposta3() {
+  document.querySelectorAll('input[name="resposta3"]').forEach((elem) => elem.checked = false);
+  document.getElementById('resultado3').innerHTML = '';
+}
+
+function verificarResposta4() {
+      const resposta = document.querySelector('input[name="resposta4"]:checked').value;
+      if (resposta === "32+15=46") {
+        document.getElementById('resultado4').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado4').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta4() {
+      document.querySelectorAll('input[name="resposta4"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado4').innerHTML = '';
+    }
+
+    function verificarResposta5() {
+      const resposta = document.querySelector('input[name="resposta5"]:checked').value;
+      if (resposta === "65+18") {
+        document.getElementById('resultado5').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado5').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta5() {
+      document.querySelectorAll('input[name="resposta5"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado5').innerHTML = '';
+    }
+  </script>
+</body>
+</html>

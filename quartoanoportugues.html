@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>português</title>
+  <style>
+    body {
+      background-color: rgb(20, 31, 35);
+      color: rgb(73, 192, 248);
+    }
+    .questao {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center">Você escolheu Língua portuguesa do quarto ano!</h1>
+  <h3 style="text-align: center">Por favor, responda às seguintes perguntas:</h3>
+
+  <div class="questao">
+    <h4>Qual frase está escrita corretamente:</h4>
+    <input type="radio" id="Os meninos gostam de jogarem bola no recreio." name="resposta1" value="Os meninos gostam de jogarem bola no recreio.">
+    <label for="Os meninos gostam de jogarem bola no recreio.">Os meninos gostam de jogarem bola no recreio.</label>
+    <input type="radio" id="A Alice comprimentou o tio e deu recado À tia." name="resposta1" value="A Alice comprimentou o tio e deu recado À tia.">
+    <label for="A Alice comprimentou o tio e deu recado À tia.">A Alice comprimentou o tio e deu recado À tia.</label>
+    <input type="radio" id="Os livros da biblioteca estão desarrumados." name="resposta1" value="Os livros da biblioteca estão desarrumados.">
+    <label for="Os livros da biblioteca estão desarrumados.">Os livros da biblioteca estão desarrumados.</label>
+    <button onclick="verificarResposta1()">Verificar</button>
+    <button onclick="limparResposta1()">Limpar</button>
+    <p id="resultado1"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual palavra está com a acentuação correta:</h4>
+    <input type="radio" id="Açucar" name="resposta2" value="Açucar">
+    <label for="Açucar">Açucar</label>
+    <input type="radio" id="lapis" name="resposta2" value="lapis">
+    <label for="lapis">lapis</label>
+    <input type="radio" id="ima" name="resposta2" value="ima">
+    <label for="ima">ima</label>
+    <button onclick="verificarResposta2()">Verificar</button>
+    <button onclick="limparResposta2()">Limpar</button>
+    <p id="resultado2"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual frase não tem erro de concordÂncia:</h4>
+    <input type="radio" id="O cachorro marrons correu no parque" name="resposta3" value="O cachorro marrons correu no parque">
+    <label for="O cachorro marrons correu no parque">O cachorro marrons correu no parque</label>
+    <input type="radio" id="A aluna inteligente ganharam o concurso de portugues" name="resposta3" value="A aluna inteligente ganharam o concurso de portugues">
+    <label for="A aluna inteligente ganharam o concurso de portugues">A aluna inteligente ganharam o concurso de portugues</label>
+    <input type="radio" id="O menino esperto trouxe sua bola" name="resposta3" value="O menino esperto trouxe sua bola">
+    <label for="O menino esperto trouxe sua bola">O menino esperto trouxe sua bola</label>
+    <button onclick="verificarResposta3()">Verificar</button>
+    <button onclick="limparResposta3()">Limpar</button>
+    <p id="resultado3"></p>
+  </div>
+
+  <div class="questao">
+    <h4>No trecho "O sol brilhava forte no céu. A praia estava cheia de pessoas.
+        As crianças brincavam na areia." Qual é o cenário descrito nesse trecho?</h4>
+    <input type="radio" id="Uma floresta escura" name="resposta4" value="Uma floresta escura">
+    <label for="Uma floresta escura">Uma floresta escura</label>
+    <input type="radio" id="Uma praia ensolarada" name="resposta4" value="Uma praia ensolarada">
+    <label for="Uma praia ensolarada">Uma praia ensolarada</label>
+    <input type="radio" id=" Uma cidade movimentada" name="resposta4" value=" Uma cidade movimentada">
+    <label for=" Uma cidade movimentada"> Uma cidade movimentada</label>
+    <button onclick="verificarResposta4()">Verificar</button>
+    <button onclick="limparResposta4()">Limpar</button>
+    <p id="resultado4"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual é a palavra correta para completar a frase: 
+        "Eu amo ler ___ meus livros favoritos."</h4>
+    <input type="radio" id="os" name="resposta5" value="os">
+    <label for="os">os</label>
+    <input type="radio" id="meus" name="resposta5" value="meus">
+    <label for="meus">meus</label>
+    <input type="radio" id="me" name="resposta5" value="me">
+    <label for="me">me</label>
+    <button onclick="verificarResposta5()">Verificar</button>
+    <button onclick="limparResposta5()">Limpar</button>
+    <p id="resultado5"></p>
+  </div>
+
+  <script>
+    function verificarResposta1() {
+      const resposta = document.querySelector('input[name="resposta1"]:checked').value;
+      if (resposta === "Os livros da biblioteca estão desarrumados.") {
+        document.getElementById('resultado1').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado1').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta1() {
+      document.querySelectorAll('input[name="resposta1"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado1').innerHTML = '';
+    }
+    
+    function verificarResposta2() {
+      const resposta = document.querySelector('input[name="resposta2"]:checked').value;
+      if (resposta === "Açucar") {
+        document.getElementById('resultado2').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado2').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta2() {
+      document.querySelectorAll('input[name="resposta2"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado2').innerHTML = '';
+    }
+
+    function verificarResposta3() {
+  const resposta = document.querySelector('input[name="resposta3"]:checked').value;
+  if (resposta === "O menino esperto trouxe sua bola") {
+    document.getElementById('resultado3').innerHTML = 'Resposta correta!';
+  } else {
+    document.getElementById('resultado3').innerHTML = 'Resposta incorreta!';
+  }
+}
+
+function limparResposta3() {
+  document.querySelectorAll('input[name="resposta3"]').forEach((elem) => elem.checked = false);
+  document.getElementById('resultado3').innerHTML = '';
+}
+
+
+function verificarResposta4() {
+      const resposta = document.querySelector('input[name="resposta4"]:checked').value;
+      if (resposta === "Uma praia ensolarada") {
+        document.getElementById('resultado4').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado4').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta4() {
+      document.querySelectorAll('input[name="resposta4"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado4').innerHTML = '';
+    }
+
+    function verificarResposta5() {
+      const resposta = document.querySelector('input[name="resposta5"]:checked').value;
+      if (resposta === "os") {
+        document.getElementById('resultado5').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado5').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta5() {
+      document.querySelectorAll('input[name="resposta5"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado5').innerHTML = '';
+    }
+  </script>
+</body>
+</html>

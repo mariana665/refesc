@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>português</title>
+  <style>
+    body {
+      background-color: rgb(20, 31, 35);
+      color: rgb(73, 192, 248);
+    }
+    .questao {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center">Você escolheu Língua portuguesa do quinto ano!</h1>
+  <h3 style="text-align: center">Por favor, responda às seguintes perguntas:</h3>
+
+  <div class="questao">
+    <h4>O que significa a palavra "amizade"?</h4>
+    <input type="radio" id="Relacionamento familiar" name="resposta1" value="Relacionamento familiar">
+    <label for="Relacionamento familiar">Relacionamento familiar</label>
+    <input type="radio" id="Relacionamento entre amigos" name="resposta1" value="Relacionamento entre amigos">
+    <label for="Relacionamento entre amigos">Relacionamento entre amigos</label>
+    <input type="radio" id="Relacionamento profissional" name="resposta1" value="Relacionamento profissional">
+    <label for="Relacionamento profissional">Relacionamento profissional</label>
+    <button onclick="verificarResposta1()">Verificar</button>
+    <button onclick="limparResposta1()">Limpar</button>
+    <p id="resultado1"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual é a forma correta de escrever a palavra "cachorro" no plural?</h4>
+    <input type="radio" id="Cachorros" name="resposta2" value="Cachorros">
+    <label for="Cachorros">Cachorros</label>
+    <input type="radio" id="Cachorres" name="resposta2" value="Cachorres">
+    <label for="Cachorres">Cachorres</label>
+    <input type="radio" id="Cachorroses" name="resposta2" value="Cachorroses">
+    <label for="Cachorroses">Cachorroses</label>
+    <button onclick="verificarResposta2()">Verificar</button>
+    <button onclick="limparResposta2()">Limpar</button>
+    <p id="resultado2"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual é o verbo conjugado para a terceira pessoa do singular do presente do indicativo de "falar"?</h4>
+    <input type="radio" id="Falo" name="resposta3" value="Falo">
+    <label for="Falo">Falo</label>
+    <input type="radio" id="Falas" name="resposta3" value="Falas">
+    <label for="Falas">Falas</label>
+    <input type="radio" id="Fala" name="resposta3" value="Fala">
+    <label for="Fala">Fala</label>
+    <button onclick="verificarResposta3()">Verificar</button>
+    <button onclick="limparResposta3()">Limpar</button>
+    <p id="resultado3"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual é o objetivo principal de um texto descritivo?</h4>
+    <input type="radio" id="Convencer o leitor" name="resposta4" value="Convencer o leitor">
+    <label for="Convencer o leitor">Convencer o leitor</label>
+    <input type="radio" id="Descrever um objeto ou cenário" name="resposta4" value="Descrever um objeto ou cenário">
+    <label for="Descrever um objeto ou cenário">Descrever um objeto ou cenário</label>
+    <input type="radio" id="Contar uma história" name="resposta4" value="Contar uma históriaa">
+    <label for="Contar uma história">Contar uma história</label>
+    <button onclick="verificarResposta4()">Verificar</button>
+    <button onclick="limparResposta4()">Limpar</button>
+    <p id="resultado4"></p>
+  </div>
+
+  <div class="questao">
+    <h4>2. Qual é a estrutura básica de um parágrafo?</h4>
+    <input type="radio" id="Título, introdução, desenvolvimento e conclusão" name="resposta5" value="Título, introdução, desenvolvimento e conclusão">
+    <label for="Título, introdução, desenvolvimento e conclusão">Título, introdução, desenvolvimento e conclusão</label>
+    <input type="radio" id="Introdução, desenvolvimento e conclusão" name="resposta5" value="Introdução, desenvolvimento e conclusão">
+    <label for="Introdução, desenvolvimento e conclusão">Introdução, desenvolvimento e conclusão</label>
+    <input type="radio" id="Título, desenvolvimento e conclusão" name="resposta5" value="Título, desenvolvimento e conclusão">
+    <label for="Título, desenvolvimento e conclusão">Título, desenvolvimento e conclusão</label>
+    <button onclick="verificarResposta5()">Verificar</button>
+    <button onclick="limparResposta5()">Limpar</button>
+    <p id="resultado5"></p>
+  </div>
+
+  <script>
+    function verificarResposta1() {
+      const resposta = document.querySelector('input[name="resposta1"]:checked').value;
+      if (resposta === "Relacionamento entre amigos") {
+        document.getElementById('resultado1').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado1').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta1() {
+      document.querySelectorAll('input[name="resposta1"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado1').innerHTML = '';
+    }
+    
+    function verificarResposta2() {
+      const resposta = document.querySelector('input[name="resposta2"]:checked').value;
+      if (resposta === "Cachorros") {
+        document.getElementById('resultado2').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado2').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta2() {
+      document.querySelectorAll('input[name="resposta2"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado2').innerHTML = '';
+    }
+
+    function verificarResposta3() {
+  const resposta = document.querySelector('input[name="resposta3"]:checked').value;
+  if (resposta === "Fala") {
+    document.getElementById('resultado3').innerHTML = 'Resposta correta!';
+  } else {
+    document.getElementById('resultado3').innerHTML = 'Resposta incorreta!';
+  }
+}
+
+function limparResposta3() {
+  document.querySelectorAll('input[name="resposta3"]').forEach((elem) => elem.checked = false);
+  document.getElementById('resultado3').innerHTML = '';
+}
+
+
+function verificarResposta4() {
+      const resposta = document.querySelector('input[name="resposta4"]:checked').value;
+      if (resposta === "Descrever um objeto ou cenário") {
+        document.getElementById('resultado4').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado4').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta4() {
+      document.querySelectorAll('input[name="resposta4"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado4').innerHTML = '';
+    }
+
+    function verificarResposta5() {
+      const resposta = document.querySelector('input[name="resposta5"]:checked').value;
+      if (resposta === "Título, introdução, desenvolvimento e conclusão") {
+        document.getElementById('resultado5').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado5').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta5() {
+      document.querySelectorAll('input[name="resposta5"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado5').innerHTML = '';
+    }
+  </script>
+</body>
+</html>

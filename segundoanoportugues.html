@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>português</title>
+  <style>
+    body {
+      background-color: rgb(20, 31, 35);
+      color: rgb(73, 192, 248);
+    }
+    .questao {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center">Você escolheu Língua portuguesa do segundo ano!</h1>
+  <h3 style="text-align: center">Por favor, responda às seguintes perguntas:</h3>
+
+  <div class="questao">
+    <h4>Qual o sinal de pontuação usado para fazer perguntas?</h4>
+    <input type="radio" id="!" name="resposta1" value="!">
+    <label for="!">!</label>
+    <input type="radio" id="?" name="resposta1" value="?">
+    <label for="?">?</label>
+    <input type="radio" id="." name="resposta1" value=".">
+    <label for=".">.</label>
+    <button onclick="verificarResposta1()">Verificar</button>
+    <button onclick="limparResposta1()">Limpar</button>
+    <p id="resultado1"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual o plural da palavra "pastel"?</h4>
+    <input type="radio" id="pastéis" name="resposta2" value="pastéis">
+    <label for="pastéis">pastéis</label>
+    <input type="radio" id="Pasteus" name="resposta2" value="Pasteus">
+    <label for="Pasteus">Pasteus</label>
+    <input type="radio" id="Pastois" name="resposta2" value="Pastois">
+    <label for="Pastois">Pastois</label>
+    <button onclick="verificarResposta2()">Verificar</button>
+    <button onclick="limparResposta2()">Limpar</button>
+    <p id="resultado2"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual o antônimo da palavra "alegria"?</h4>
+    <input type="radio" id="Felicidade" name="resposta3" value="Felicidade">
+    <label for="Felicidade">Felicidade</label>
+    <input type="radio" id="Inveja" name="resposta3" value="Inveja">
+    <label for="Inveja">Inveja</label>
+    <input type="radio" id="Tristeza" name="resposta3" value="Tristeza">
+    <label for="Tristeza">Tristeza</label>
+    <button onclick="verificarResposta3()">Verificar</button>
+    <button onclick="limparResposta3()">Limpar</button>
+    <p id="resultado3"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual o singular da palavra "cidadãos"?</h4>
+    <input type="radio" id="Cidade" name="resposta4" value="Cidade">
+    <label for="Cidade">Cidade</label>
+    <input type="radio" id="cidadão" name="resposta4" value="cidadão">
+    <label for="cidadão">cidadão</label>
+    <input type="radio" id="Cidadã" name="resposta4" value="Cidadã">
+    <label for="Cidadã">Cidadã</label>
+    <button onclick="verificarResposta4()">Verificar</button>
+    <button onclick="limparResposta4()">Limpar</button>
+    <p id="resultado4"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Ajude Cláudia na lista de compras, colocando os produtos em ordem alfabética: Maçã, uva, banana</h4>
+    <input type="radio" id="Uva, banana, Maçã" name="resposta5" value="Uva, banana, maçã">
+    <label for="Uva, banana, maçã">Uva, banana, maça</label>
+    <input type="radio" id="Banana, maçã, uva" name="resposta5" value="Banana, maçã, uva">
+    <label for="Banana, maçã, uva">Banana, maçã, uva</label>
+    <input type="radio" id="Banana, uva, maçã" name="resposta5" value="Banana, uva, maçã">
+    <label for="Banana, uva, maçã">Banana, uva, maçã</label>
+    <button onclick="verificarResposta5()">Verificar</button>
+    <button onclick="limparResposta5()">Limpar</button>
+    <p id="resultado5"></p>
+  </div>
+
+  <script>
+    function verificarResposta1() {
+      const resposta = document.querySelector('input[name="resposta1"]:checked').value;
+      if (resposta === "?") {
+        document.getElementById('resultado1').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado1').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta1() {
+      document.querySelectorAll('input[name="resposta1"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado1').innerHTML = '';
+    }
+    
+    function verificarResposta2() {
+      const resposta = document.querySelector('input[name="resposta2"]:checked').value;
+      if (resposta === "pastéis") {
+        document.getElementById('resultado2').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado2').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta2() {
+      document.querySelectorAll('input[name="resposta2"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado2').innerHTML = '';
+    }
+
+    function verificarResposta3() {
+  const resposta = document.querySelector('input[name="resposta3"]:checked').value;
+  if (resposta === "Tristeza") {
+    document.getElementById('resultado3').innerHTML = 'Resposta correta!';
+  } else {
+    document.getElementById('resultado3').innerHTML = 'Resposta incorreta!';
+  }
+}
+
+function limparResposta3() {
+  document.querySelectorAll('input[name="resposta3"]').forEach((elem) => elem.checked = false);
+  document.getElementById('resultado3').innerHTML = '';
+}
+
+
+function verificarResposta4() {
+      const resposta = document.querySelector('input[name="resposta4"]:checked').value;
+      if (resposta === "cidadão") {
+        document.getElementById('resultado4').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado4').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta4() {
+      document.querySelectorAll('input[name="resposta4"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado4').innerHTML = '';
+    }
+
+    function verificarResposta5() {
+      const resposta = document.querySelector('input[name="resposta5"]:checked').value;
+      if (resposta === "Banana, maçã, uva") {
+        document.getElementById('resultado5').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado5').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta5() {
+      document.querySelectorAll('input[name="resposta5"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado5').innerHTML = '';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matemática</title>
+  <style>
+    body {
+      background-color: rgb(20, 31, 35);
+      color: rgb(73, 192, 248);
+    }
+    .questao {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center">Você escolheu matemática do quarto ano!</h1>
+  <h3 style="text-align: center">Por favor, responda às seguintes perguntas:</h3>
+  
+  <div class="questao">
+    <h4>Paulo faz aula de musculação 3 vezes por semana, em uma academia.
+        Cada aula tem duração de 45 minutos.
+        Quantos segundos Paulo faz de musculação por semana?</h4>
+    <input type="radio" id="8100" name="resposta1" value="8100">
+    <label for="8100">8100</label>
+    <input type="radio" id="9500" name="resposta1" value="9500">
+    <label for="9500">9500</label>
+    <input type="radio" id="8900" name="resposta1" value="8900">
+    <label for="8900">8900</label>
+    <button onclick="verificarResposta1()">Verificar</button>
+    <button onclick="limparResposta1()">Limpar</button>
+    <p id="resultado1"></p>
+  </div>
+  
+  <div class="questao">
+    <h4>Henrique joga vôlei 3 vezes por semana, das
+        09 horas até as 11 horas, com 2 intervalos de 5 minutos.
+        Quantas horas Henrique treina na semana?</h4>
+    <input type="radio" id="6 horas" name="resposta2" value="6 horas">
+    <label for="6 horas">6 horas</label>
+    <input type="radio" id="5 horas e 45 minutos" name="resposta2" value="5 horas e 45 minutos">
+    <label for="5 horas e 45 minutos">5 horas e 45 minutos</label>
+    <input type="radio" id="5 horas e 30 minutos" name="resposta2" value="5 horas e 30 minutos">
+    <label for="5 horas e 30 minutos">5 horas e 30 minutos</label>
+    <button onclick="verificarResposta2()">Verificar</button>
+    <button onclick="limparResposta2()">Limpar</button>
+    <p id="resultado2"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Uma fábrica de brinquedos produz anualmente 2900 carrinhos, 
+        1850 bolas, 1450 bonecas. Quantos brinquedos essa fábrica produz?
+        </h4>
+    <input type="radio" id="6800" name="resposta3" value="6800">
+    <label for="6800">6800</label>
+    <input type="radio" id="7500" name="resposta3" value="7500">
+    <label for="7500">7500</label>
+    <input type="radio" id="6200" name="resposta3" value="6200">
+    <label for="6200">6200</label>
+    <button onclick="verificarResposta3()">Verificar</button>
+    <button onclick="limparResposta3()">Limpar</button>
+    <p id="resultado3"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Qual o resultado do calculo 98-75=?</h4>
+    <input type="radio" id="43" name="resposta4" value="43">
+    <label for="43">43</label>
+    <input type="radio" id="23" name="resposta4" value="23">
+    <label for="23">23</label>
+    <input type="radio" id=33" name="resposta4" value="33">
+    <label for="33">33</label>
+    <button onclick="verificarResposta4()">Verificar</button>
+    <button onclick="limparResposta4()">Limpar</button>
+    <p id="resultado4"></p>
+  </div>
+
+  <div class="questao">
+    <h4>Para entrar em casa, João precisa subir 16 degraus. 
+        Da hora em que acorda até a hora de dormir,
+         ele sobe esses degraus 3 vezes. 
+        Quantos degraus João sobe durante o dia?</h4>
+    <input type="radio" id="48" name="resposta5" value="48">
+    <label for="48">48</label>
+    <input type="radio" id="36" name="resposta5" value="36">
+    <label for="36">36</label>
+    <input type="radio" id="42" name="resposta5" value="42">
+    <label for="42">42</label>
+    <button onclick="verificarResposta5()">Verificar</button>
+    <button onclick="limparResposta5()">Limpar</button>
+    <p id="resultado5"></p>
+  </div>
+
+  <script>
+    function verificarResposta1() {
+      const resposta = document.querySelector('input[name="resposta1"]:checked').value;
+      if (resposta === "8100") {
+        document.getElementById('resultado1').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado1').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta1() {
+      document.querySelectorAll('input[name="resposta1"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado1').innerHTML = '';
+    }
+    
+    function verificarResposta2() {
+      const resposta = document.querySelector('input[name="resposta2"]:checked').value;
+      if (resposta === "5 horas e 30 minutos") {
+        document.getElementById('resultado2').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado2').innerHTML = 'Resposta incorreta!';
+      }
+    }
+    
+    function limparResposta2() {
+      document.querySelectorAll('input[name="resposta2"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado2').innerHTML = '';
+    }
+
+    function verificarResposta3() {
+  const resposta = document.querySelector('input[name="resposta3"]:checked').value;
+  if (resposta === "6200") {
+    document.getElementById('resultado3').innerHTML = 'Resposta correta!';
+  } else {
+    document.getElementById('resultado3').innerHTML = 'Resposta incorreta!';
+  }
+}
+
+function limparResposta3() {
+  document.querySelectorAll('input[name="resposta3"]').forEach((elem) => elem.checked = false);
+  document.getElementById('resultado3').innerHTML = '';
+}
+
+function verificarResposta4() {
+      const resposta = document.querySelector('input[name="resposta4"]:checked').value;
+      if (resposta === "23") {
+        document.getElementById('resultado4').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado4').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta4() {
+      document.querySelectorAll('input[name="resposta4"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado4').innerHTML = '';
+    }
+
+    function verificarResposta5() {
+      const resposta = document.querySelector('input[name="resposta5"]:checked').value;
+      if (resposta === "48") {
+        document.getElementById('resultado5').innerHTML = 'Resposta correta!';
+      } else {
+        document.getElementById('resultado5').innerHTML = 'Resposta incorreta!';
+      }
+    }
+
+    function limparResposta5() {
+      document.querySelectorAll('input[name="resposta5"]').forEach((elem) => elem.checked = false);
+      document.getElementById('resultado5').innerHTML = '';
+    }
+  </script>
+</body>
+</html>
